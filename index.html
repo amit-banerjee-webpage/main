@@ -1,339 +1,561 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic profile of Amit Banerjee, Associate Professor in Computer Science and Engineering at South Asian University, New Delhi.">
-  <meta name="author" content="Amit Banerjee">
-  <title>Amit Banerjee | Academic Profile</title>
-  <style>
-    :root {
-      --navy: #163b56;
-      --blue: #176b86;
-      --teal: #239b91;
-      --ink: #263746;
-      --muted: #657787;
-      --line: #dce6ec;
-      --paper: #ffffff;
-      --background: #f3f7fa;
-      --soft: #eaf5f4;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--background);
-      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    a { color: #087b83; text-underline-offset: 3px; }
-    a:hover { color: var(--navy); }
-    .container { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
-    .site-header {
-      position: relative;
-      overflow: hidden;
-      padding: 48px 0;
-      color: white;
-      background: linear-gradient(120deg, #102f49, #155c78 65%, #168078);
-    }
-    .site-header::after {
-      content: "";
-      position: absolute;
-      width: 390px;
-      height: 390px;
-      right: -160px;
-      bottom: -300px;
-      border: 1px solid rgba(255,255,255,.22);
-      border-radius: 50%;
-      box-shadow: 0 0 0 38px rgba(255,255,255,.04), 0 0 0 78px rgba(255,255,255,.025);
-      pointer-events: none;
-    }
-    .profile-left { display: flex; align-items: center; gap: 28px; position: relative; z-index: 1; }
-    .profile-pic {
-      display: block;
-      flex: 0 0 126px;
-      width: 126px;
-      height: 126px;
-      object-fit: cover;
-      object-position: center 25%;
-      border: 4px solid rgba(255,255,255,.95);
-      border-radius: 50%;
-      box-shadow: 0 8px 24px rgba(0,0,0,.2);
-      background: #eaf0f4;
-    }
-    .eyebrow { margin: 0 0 7px; color: #a9e8df; font-size: .72rem; font-weight: 750; letter-spacing: .17em; }
-    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; }
-    h1 { margin: 0 0 10px; color: white; font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.1; }
-    .role { margin: 4px 0; color: #f0f7fa; font-size: 1rem; line-height: 1.45; }
-    .sub { margin: 8px 0 0; color: #c8dfe9; font-size: .92rem; }
-    .site-nav {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(255,255,255,.97);
-      border-bottom: 1px solid var(--line);
-      box-shadow: 0 3px 12px rgba(20,48,72,.05);
-    }
-    .site-nav .inner { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: thin; }
-    .site-nav a {
-      flex: 0 0 auto;
-      display: block;
-      padding: 13px 11px;
-      color: #496477;
-      border-bottom: 3px solid transparent;
-      font-size: .83rem;
-      font-weight: 700;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .site-nav a:hover, .site-nav a:focus-visible { color: var(--blue); border-bottom-color: var(--teal); outline: none; }
-    main { padding: 34px 0 56px; }
-    .content-card {
-      margin: 0 0 19px;
-      padding: clamp(22px, 3.5vw, 34px);
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      box-shadow: 0 10px 28px rgba(22,49,70,.055);
-      scroll-margin-top: 88px;
-    }
-    .content-card h2 {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-      margin: 0 0 16px;
-      padding: 0 0 12px;
-      color: var(--navy);
-      border-bottom: 1px solid var(--line);
-      font-size: 1.42rem;
-      line-height: 1.3;
-    }
-    .content-card h2::before { content: ""; width: 5px; height: 24px; flex: 0 0 5px; border-radius: 4px; background: linear-gradient(var(--teal), #4c8fb4); }
-    .content-card h3 { margin: 20px 0 8px; color: var(--navy); font-size: 1.08rem; }
-    .content-card p { margin: 8px 0; }
-    .content-card ol, .content-card ul { margin: 7px 0; padding-left: 1.4rem; }
-    .content-card li { margin: 6px 0; padding-left: 3px; line-height: 1.52; }
-    .content-card li::marker { color: var(--teal); font-weight: 700; }
-    .meta { color: var(--muted); }
-    .pill {
-      display: inline-block;
-      margin: 4px 5px 4px 0;
-      padding: 5px 11px;
-      color: #17626d;
-      background: var(--soft);
-      border: 1px solid #d6ebea;
-      border-radius: 999px;
-      font-size: .85rem;
-      font-weight: 650;
-    }
-    .hero {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-    padding: 30px 20px;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic profile of Amit Banerjee, Associate Professor in Computer Science and Engineering at South Asian University, New Delhi.">
+<meta name="author" content="Amit Banerjee">
+<meta name="theme-color" content="#0b1e33">
+<title>Amit Banerjee | Academic Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#08182a;--navy:#0f2a45;--navy-2:#153451;--blue:#2a6a98;
+  --gold:#e3b55a;--gold-soft:#f3d79a;--gold-deep:#a9792a;
+  --ink:#1d2f40;--muted:#5d7083;--paper:#fff;--wash:#f4f7fa;--line:#e2e9ef;
+  --radius:18px;--max:1180px;
+  --shadow-sm:0 2px 8px rgba(15,42,69,.06);--shadow:0 10px 30px rgba(15,42,69,.08);--shadow-lg:0 24px 60px rgba(15,42,69,.16);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;color:var(--ink);background:var(--wash);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--blue);text-decoration:none;transition:color .2s}
+a:hover{color:var(--gold-deep)}
+.container{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
+.skip{position:absolute;left:-999px;top:8px;z-index:100;background:#fff;padding:8px 14px;border-radius:8px}
+.skip:focus{left:12px}
 
-.profile-left {
-    flex: 0 0 180px;
-}
+/* ---------- Navigation ---------- */
+.site-nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s,padding .3s;padding:18px 0}
+.site-nav.scrolled{background:rgba(8,24,42,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:#fff;font-weight:700;line-height:1}
+.brand:hover{color:#fff}
+.brand-mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.6);font-family:var(--serif);font-size:1.05rem;line-height:1;color:var(--gold-soft)}
+.brand span{display:flex;flex-direction:column;gap:5px}
+.brand strong{font-size:1rem;letter-spacing:.06em}
+.brand small{font-size:.6rem;letter-spacing:.22em;color:var(--gold-soft)}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{color:rgba(255,255,255,.82);font-size:.86rem;font-weight:500;padding:8px 11px;border-radius:999px;transition:color .2s,background .2s}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.nav-links a.active{color:#fff;background:rgba(227,181,90,.18);box-shadow:inset 0 0 0 1px rgba(227,181,90,.4)}
+.menu-btn{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.25);border-radius:12px;background:transparent;color:#fff;cursor:pointer;position:relative;z-index:2}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:20px;height:2px;margin:auto;background:currentColor;border-radius:2px;position:relative;transition:transform .3s,background .3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-6px}.menu-btn span::after{top:6px}
+.menu-open .menu-btn span{background:transparent}
+.menu-open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
+.menu-open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
 
-.profile-pic {
-    width: 180px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 50%;
-    display: block;
-}
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1200px 600px at 85% -10%,#1f5a86 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#173d63 0%,transparent 55%),linear-gradient(160deg,var(--night),var(--navy) 55%,#123659);padding:118px 0 60px;isolation:isolate}
+#netCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.7}
+.hero-grid{display:flex;align-items:center;gap:40px}
+.portrait{position:relative;flex:0 0 190px;width:190px;height:190px;border-radius:50%;padding:5px;background:conic-gradient(from 200deg,var(--gold-soft),var(--gold),#7fb3d9,var(--gold-soft))}
+.portrait img,.portrait .initials{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 25%;border:4px solid var(--navy);background:#dfe8f0}
+.portrait .initials{display:none;place-items:center;font-family:var(--serif);font-size:3.4rem;font-weight:700;color:var(--blue)}
+.portrait.noimg img{display:none}.portrait.noimg .initials{display:grid}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold-soft);text-transform:uppercase;letter-spacing:.18em;font-size:.74rem;font-weight:700}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.hero h1{margin:10px 0 8px;font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:600}
+.role{margin:0;font-size:1.08rem;color:rgba(255,255,255,.92)}
+.role strong{color:#fff}
+.sub{margin:2px 0 0;color:rgba(255,255,255,.7);font-size:.95rem}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.hero-chips span{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:999px;color:rgba(255,255,255,.9);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.hero-chips span.award{color:#2a1d05;background:linear-gradient(135deg,var(--gold-soft),var(--gold));border-color:transparent}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.93rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-soft),var(--gold));color:#2a1d05;box-shadow:0 10px 30px rgba(227,181,90,.35)}
+.btn-gold:hover{color:#2a1d05}
+.btn-ghost{color:#fff;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{color:#fff;background:rgba(255,255,255,.12)}
+.btn-outline{color:var(--navy);border:1px solid #cbd8e3;background:#fff}
+.btn-outline:hover{color:var(--navy);background:#eef4f9}
+.btn svg{width:16px;height:16px}
 
-.profile-details {
-    flex: 1;
-}
+/* ---------- Sections ---------- */
+main{padding:56px 0 90px}
+.section{margin-top:96px}
+.section:first-child{margin-top:0}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gold-deep);font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.kicker::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--gold)}
+.section-title{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:12px 0 14px;color:var(--navy);font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:600}
+.count{padding:3px 11px;border-radius:999px;background:#fdf3de;color:var(--gold-deep);font-size:.8rem;font-weight:700;font-family:var(--sans);letter-spacing:0}
+.section-lead{max-width:820px;margin:0 0 30px;color:var(--muted);font-size:1.02rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
 
-.profile-details h1 {
-    margin-top: 0;
-    margin-bottom: 12px;
-}
+/* About */
+.about-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:26px;align-items:start}
+.about-text{padding:36px}
+.about-text p{margin:0;font-size:1.03rem;color:#34495c}
+.about-text p::first-letter{float:left;font-family:var(--serif);font-size:3.6rem;line-height:.9;padding:6px 10px 0 0;color:var(--gold-deep)}
+.facts{padding:30px;background:linear-gradient(160deg,var(--navy),#1b4870);color:#fff;border:none;position:relative;overflow:hidden}
+.facts::before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,.08);box-shadow:0 0 0 30px rgba(255,255,255,.03),0 0 0 60px rgba(255,255,255,.02)}
+.facts h3{margin:0 0 16px;font-size:1.3rem;color:#fff}
+.timeline{position:relative;margin:0;padding:0;list-style:none}
+.timeline li{position:relative;padding:0 0 18px 26px;font-size:.9rem;line-height:1.5;color:rgba(255,255,255,.85)}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:4px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(227,181,90,.2)}
+.timeline li::after{content:"";position:absolute;left:8px;top:20px;bottom:0;width:2px;background:rgba(255,255,255,.15)}
+.timeline li:last-child::after{display:none}
+.timeline b{display:block;color:var(--gold-soft);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
 
-.profile-details p {
-    margin: 6px 0;
-}
+/* Research */
+.interest-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.interest{padding:22px 18px;text-align:center;transition:transform .25s,box-shadow .25s}
+.interest:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.interest .ico{width:52px;height:52px;margin:0 auto 12px;border-radius:15px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c)}
+.interest .ico svg{width:26px;height:26px}
+.interest h3{margin:0;font-family:var(--sans);font-size:.95rem;font-weight:700;color:var(--navy);line-height:1.3}
+.research-note{margin:20px 0 0;color:var(--muted)}
+.research-note a{font-weight:600}
 
-/* Stack the picture and text on small screens */
-@media (max-width: 600px) {
-    .hero {
-        flex-direction: column;
-        text-align: center;
-    }
+/* Publications */
+.pub-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.search{position:relative;flex:0 1 340px}
+.search input{width:100%;padding:11px 14px 11px 40px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-size:.92rem;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.search input:focus{border-color:#9fc0d8;box-shadow:0 0 0 4px rgba(42,106,152,.12)}
+.search svg{position:absolute;left:14px;top:50%;width:16px;height:16px;margin-top:-8px;color:var(--muted)}
+.pub-note{font-size:.85rem;color:var(--muted)}
+.pub-list{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.pub{display:grid;grid-template-columns:70px 1fr;gap:18px;align-items:start;padding:16px 20px;background:#fff;border:1px solid var(--line);border-radius:14px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.pub:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:#d4e0ea}
+.pub-year{display:grid;place-items:center;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--navy),#1d527d);color:var(--gold-soft);font-family:var(--serif);font-weight:600;font-size:1.02rem}
+.pub-text{font-size:.93rem;line-height:1.6;color:#33495c}
+.pub-text em,.pub-text i{color:var(--navy-2)}
+.status{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:999px;background:#e5f6ec;color:#17744f;font-size:.74rem;font-weight:700;font-style:normal;vertical-align:1px}
+.pub.hidden{display:none}
+.no-match{display:none;padding:18px;text-align:center;color:var(--muted)}
+
+/* Teaching */
+.teach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.term{padding:20px 22px}
+.term h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
+.term h3::before{content:"";width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
+.term ul{margin:0;padding:0;list-style:none}
+.term li{padding:8px 0;border-top:1px dashed var(--line);font-size:.92rem;font-weight:600;color:var(--navy)}
+.term li:first-child{border-top:none;padding-top:0}
+
+/* Talks */
+.talks{position:relative;margin:0;padding:0 0 0 4px;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}
+.talk{position:relative;display:flex;gap:14px;align-items:flex-start;padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:14px}
+.talk .yr{flex:0 0 auto;padding:3px 10px;border-radius:999px;background:var(--navy);color:var(--gold-soft);font-size:.76rem;font-weight:700}
+.talk p{margin:0;font-size:.9rem;line-height:1.5;color:#33495c}
+
+/* Lab */
+.lab-card{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:36px 40px;border:none;color:#fff;background:radial-gradient(500px 260px at 100% 0%,#24618f,transparent 70%),linear-gradient(140deg,var(--navy),#163e62);position:relative;overflow:hidden}
+.lab-card h2{margin:10px 0 10px;color:#fff;font-size:clamp(1.5rem,3vw,2.1rem);font-weight:600}
+.lab-card p{margin:0;max-width:640px;color:rgba(255,255,255,.8)}
+.lab-card .kicker{color:var(--gold-soft)}
+.lab-logo{width:120px;height:120px;color:#fff;opacity:.95}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.c-card{padding:28px}
+.c-card .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px;background:#fdf3de;color:var(--gold-deep)}
+.c-card .ico svg{width:22px;height:22px}
+.c-card h3{margin:0 0 8px;font-size:1.15rem;color:var(--navy)}
+.c-card p{margin:0;color:var(--muted);font-size:.94rem}
+.c-card a{font-weight:600}
+
+footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-size:.9rem}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.to-top{display:inline-flex;align-items:center;gap:8px;color:#fff;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2)}
+.to-top:hover{color:var(--night);background:var(--gold)}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media(max-width:1100px){
+  .nav-links a{padding:8px 8px;font-size:.82rem}
+  .interest-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-    .publication-status {
-      display: inline-block;
-      margin-left: 4px;
-      padding: 2px 8px;
-      color: #176d55;
-      background: #e7f6ed;
-      border-radius: 999px;
-      font-size: .78rem;
-      font-weight: 700;
-    }
-    .site-footer {
-      padding: 24px 20px;
-      color: #d6e5ea;
-      background: #102f49;
-      border-top: 3px solid var(--teal);
-      font-size: .88rem;
-      text-align: center;
-    }
-    .site-footer a { color: #9be2d9; }
-    @media (max-width: 680px) {
-      .container { width: min(100% - 28px, 1080px); }
-      .site-header { padding: 34px 0; }
-      .profile-left { align-items: flex-start; gap: 17px; }
-      .profile-pic { flex-basis: 88px; width: 88px; height: 88px; border-width: 3px; }
-      h1 { font-size: clamp(1.8rem, 7vw, 2.5rem); }
-      .role { font-size: .88rem; }
-      .sub { font-size: .82rem; }
-      .site-nav .inner { width: 100%; padding: 0 7px; }
-      .site-nav a { padding: 11px 9px; font-size: .78rem; }
-      main { padding: 21px 0 36px; }
-      .content-card { margin-bottom: 14px; padding: 21px 17px; border-radius: 12px; }
-      .content-card h2 { font-size: 1.23rem; }
-      .content-card li { margin: 5px 0; }
-    }
-    @media (max-width: 390px) {
-      .profile-left { gap: 13px; }
-      .profile-pic { flex-basis: 76px; width: 76px; height: 76px; }
-      .role { font-size: .8rem; }
-      .sub { font-size: .75rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-  </style>
+@media(max-width:980px){
+  .menu-btn{display:block}
+  .nav-links{position:fixed;top:0;right:0;bottom:0;width:min(300px,82vw);flex-direction:column;align-items:stretch;gap:4px;padding:90px 20px 20px;background:var(--night);box-shadow:none;transform:translateX(100%);transition:transform .35s ease,box-shadow .35s}
+  .nav-links a{padding:12px 16px;font-size:1rem}
+  .menu-open .nav-links{transform:none;box-shadow:-20px 0 40px rgba(0,0,0,.3)}
+  .about-grid{grid-template-columns:1fr}
+  .teach-grid{grid-template-columns:1fr 1fr}
+  .talks{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .container{width:calc(100% - 32px)}
+  .hero{padding:96px 0 44px}
+  .hero-grid{flex-direction:column;align-items:flex-start;gap:22px}
+  .portrait{flex-basis:130px;width:130px;height:130px}
+  .interest-grid{grid-template-columns:1fr 1fr}
+  .teach-grid,.contact{grid-template-columns:1fr}
+  .pub{grid-template-columns:1fr;gap:8px;padding:14px 16px}
+  .pub-year{justify-self:start;height:30px;padding:0 12px;font-size:.9rem}
+  .lab-card{grid-template-columns:1fr;padding:28px}
+  .lab-logo{display:none}
+  .about-text,.facts{padding:26px}
+  .section{margin-top:72px}
+  .search{flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
 </head>
 <body>
-<header id="top" class="site-header">
-      <div class="hero container">
-      <div class="profile-left">
-      <img src="Amit2.png" class="profile-pic" alt="Amit Banerjee" loading="eager" >
-      </div>
-      <div class="profile-details">
-      <h1>Amit Banerjee</h1>
-      <p class="role"><strong>Associate Professor</strong></p> 
-      <p class="role">Department of Computer Science and Engineering</p>
-      <p class="sub">South Asian University, New Delhi, India</p>
-      </div>
-      </div>
-      </header>
-      <nav class="site-nav" aria-label="Main navigation"><div class="inner container">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-nav" id="siteNav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="Amit Banerjee, home">
+      <span class="brand-mark" aria-hidden="true">AB</span>
+      <span><strong>Amit Banerjee</strong><small>ACADEMIC PROFILE</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
       <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#journals">Journal Publications</a>
-        <a href="#conferences">Conference Publications</a>
-        <a href="#teaching">Teaching</a><a href="#participations">Conference Talks</a><a href="#lab">DSS Lab</a><a href="#contact">Contact</a>
-      </div></nav>
-      <main class="container page-layout">
-      <section class="card content-card" id="about">
-      <h2>About</h2>
+      <a href="#research">Research</a>
+      <a href="#journals">Journals</a>
+      <a href="#conferences">Conferences</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#participations">Conference Talks</a>
+      <a href="#lab">DSS Lab</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+  </div>
+</header>
+
+<!-- ============ Hero ============ -->
+<section class="hero" id="top">
+  <canvas id="netCanvas" aria-hidden="true"></canvas>
+  <div class="container hero-grid">
+    <div class="portrait" id="portrait">
+      <img src="Amit2.png" alt="Amit Banerjee" loading="eager">
+      <span class="initials" aria-hidden="true">AB</span>
+    </div>
+    <div>
+      <div class="eyebrow">South Asian University · New Delhi, India</div>
+      <h1>Amit Banerjee</h1>
+      <p class="role"><strong>Associate Professor</strong> · Department of Computer Science and Engineering</p>
+      <p class="sub">South Asian University, New Delhi, India</p>
+      <div class="hero-chips">
+        <span class="award">★ 2025 IETE Brig. M. L. Anand Award</span>
+        <span>IEEE Senior Member</span>
+        <span>ACM Member</span>
+        <span>Ph.D., National Tsing-Hua University</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="#journals">View publications
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="https://amit-banerjee-webpage.github.io/dss-lab/">DSS Laboratory ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="container" id="main">
+
+<!-- ============ About ============ -->
+<section class="section" id="about">
+  <span class="kicker">Biography</span>
+  <h2 class="section-title">About</h2>
+  <div class="about-grid">
+    <div class="card about-text reveal">
       <p><strong>Amit Banerjee</strong> is an Associate Professor in the Department of Computer Science and Engineering at South Asian University (SAU), an international university established by all SAARC Member States. He received his Ph.D. in Computer Science from National Tsing-Hua University, Hsinchu, Taiwan, in 2009, followed by two years of research experience at the SoC Technology Center, Industrial Technology Research Institute (ITRI), Taiwan. Since 2011, he has been with the Department of Computer Science, South Asian University, New Delhi. His research contributions have been widely published in leading peer-reviewed journals and international conferences. He actively engages in scholarly service as a reviewer for reputed journals and as a member of technical program committees of international conferences. Dr Banerjee is a recipient of the 2025 IETE Brig. M. L. Anand Award and holds professional memberships as an IEEE senior member and a member of the ACM.</p>
-      </section>
-      <section class="card content-card" id="research"><h2>Current Research Interests</h2>
-      <span class="pill">Distributed Systems</span><span class="pill">Blockchain Technology</span><span class="pill">Software Defined Networks</span><span class="pill">Cloud and Edge Computing</span><span class="pill">Internet-of-Things</span>
-      <p>For more detail, visit the <a href="#lab">Laboratory for Distributed Systems and Services (DSS)</a>.</p></section>
-      <section class="card content-card" id="journals"><h2>Journal Publications</h2><ol>
-      <li>H. Kafle and A. Banerjee, “Greedy Asymmetric Block Construction with Two-Side Verification for Solving Jigsaw Puzzles,” <em>IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences</em>, 2025.</li>
-      <li>S. Pandey and A. Banerjee, “Cardinality constraint non-uniform sampling for maximizing reconstruction accuracy of time-varying signals,” <em>IEEE Transactions on Information Theory</em>, vol. 70, issue 9, pp. 6746–6756, June 2024.</li>
-      <li>U. Prajapati, B. C. Chatterjee, and A. Banerjee, “GLBMF: Greedy-based Load Balancing in SDN by Reducing Switch Migrations and Prioritizing Mice Flow Traffic,” <em>Wireless Personal Communications</em>, Springer, 2024.</li>
-      <li>U. Prajapati, B. C. Chatterjee, and A. Banerjee, “FractionalLB: Controller Load Balancing using Fractional Switch Migration in Software-Defined Networks,” <em>IEEE Networking Letters</em>, vol. 6, issue 2, January 2024.</li>
-      <li>U. Prajapati, B. C. Chatterjee, and A. Banerjee, “OptiGSM: Greedy-Based Load Balancing with Minimum Switch Migrations in Software-Defined Networks,” <em>IEEE Transactions on Network and Service Management</em>, vol. 21, issue 2, October 2023.</li>
-      <li>S. Pandey and A. Banerjee, “Optimal Non-Uniform Sampling by Branch-and-Bound Approach for Speech Coding,” <em>IEEE Access</em>, vol. 10, pp. 2797–2812, December 2021.</li>
-      <li>M. S. Chishti, F. Sufyan, and A. Banerjee, “Decentralized on-chain data access via smart contracts in ethereum blockchain,” <em>IEEE Transactions on Network and Service Management</em>, vol. 19, issue 1, October 2021.</li>
-      <li>F. Sufyan and A. Banerjee, “Computation offloading for Smart devices in fog-cloud queuing system,” <em>IETE Journal of Research</em>, 2021.</li>
-      <li>S. Pandey and A. Banerjee, “A distributed approach to speaker count problem in an open-set scenario by clustering pitch features,” <em>Information</em>, MDPI, vol. 12(4), 2021.</li>
-      <li>S. Pandey, A. Banerjee, and K. Subramaniam, “Pitch contour stylization by marking voice intonation,” <em>International Journal of Advanced Computer Science and Applications</em>, vol. 12(3), 2021.</li>
-      <li>M. S. Chishti, C.-T. King, and A. Banerjee, “Exploring half-duplex communication of NFC read/write mode for secure multi-factor Authentication,” <em>IEEE Access</em>, vol. 9, pp. 6344–6357, 2021.</li>
-      <li>M. S. Chishti and A. Banerjee, “Increasing TPS rate of state-based blockchains by parallel mining,” <em>Internet Technology Letters</em>, Wiley, vol. 2(2), 2020.</li>
-      <li>F. Sufyan and A. Banerjee, “Computation offloading for distributed mobile edge computing network: A Multi-objective Approach,” <em>IEEE Access</em>, vol. 8, pp. 149915–149930, August 2020.</li>
-      <li>F. Sufyan and A. Banerjee, “Comparative analysis of network libraries for offloading efficiency in mobile cloud environment,” <em>International Journal of Advanced Computer Science and Applications</em>, vol. 10(2), pp. 574–584, 2019.</li>
-      <li>A. Banerjee, C.-T. King, and H.-C. Hsiao, “On state maintenance in cluster-based mobile ad-hoc networks,” <em>Ad Hoc Networks</em>, vol. 66, pp. 95–109, November 2017.</li>
-      <li>A. Banerjee, M. Hasan, M. A. Rahman, and R. Chapagain, “CLOAK: A stream cipher based encryption protocol for mobile cloud computing,” <em>IEEE Access</em>, vol. 5, pp. 17678–17691, August 2017.</li>
-      <li>A. Banerjee and C.-T. King, “Building ring-like overlays on wireless ad hoc and sensor networks,” <em>IEEE Transactions on Parallel and Distributed Systems</em>, vol. 20(11), pp. 1553–1566, November 2009.</li>
-      <li>H.-C. Lee, A. Banerjee, Y.-M. Fang, B.-J. Lee, and C.-T. King, “Design of a multi-functional wireless sensor for in-situ monitoring of debris flows,” <em>IEEE Transactions on Instrumentation and Measurement</em>, vol. 59(11), pp. 2958–2967, November 2010.</li>
-      </ol></section>
-      <section class="card content-card" id="conferences"><h2>Conference Publications</h2><ol>
-      <li>Arupriya, D. Nadig, B. C. Chatterjee, and A. Banerjee, “SeFA: Selective Flowlet Absorption Using P4 Switches for Controller Load Balancing in SDNs,” in <i>Proc. 41st International Conference on Information Networking (ICOIN'2027)</i>, Nha Trang, Vietnam, January 13–15, 2027. <span style="color: green;">(Accepted)</span></li>
-      <li>Arupriya, D. Nadig, B. C. Chatterjee, and A. Banerjee, “GLOW: A P4-Assisted Approach for Global Load-Aware Switch Migration in Multi-Controller Software Defined Networks,” in <i>Proc. IEEE International Symposium on Advanced Networks and Telecommunication Systems (ANTS'2026)</i>, Roorkee, India, 17 - 20 December 2026. <span style="color: green;">(Accepted)</span></li>
-      <li>M. Mondal and A. Banerjee, “PPNF: Privacy-Preserving Notary Framework Using Zero-Knowledge Proof for Secure Cross-Chain Data Sharing,” in <i>Proc. IEEE International Symposium on Advanced Networks and Telecommunication Systems (ANTS'2026)</i>, Roorkee, India, 17 - 20 December 2026. <span style="color: green;">(Accepted)</span></li>
-      <li>V.H.P.S. Lalitha and A. Banerjee, “GAAL: Greedy Account Allocation Strategy for Throughput Maximization in Sharded Blockchain,” in <i>Proc. IEEE International Conference on High Performance Computing and Communications (HPCC'2026)</i>, Luoyang, Henan, China, Oct 29 - Nov 02, 2026. <span style="color: green;">(To Appear)</span></li>
-      <li>M. Mondal and A. Banerjee, “PaNS: Partition-Based Notary Selection for Secure Validation of Cross-Chain Transactions,” in <i>Proc. 32nd IEEE International Conference on Parallel and Distributed Systems (ICPADS'2026)</i>, Tokyo, Japan from November 22-26, 2026. <span style="color: green;">(Accepted)</span></li>
-      <li>U. Prajapati, S. Pandey, B. C. Chatterjee, and A. Banerjee, “Migration Overhead Minimization for Fault-Tolerant Fractional Switch Migration in Software-Defined Networks,” in <i>Proc. 26th International Conference on Transparent Optical Networks (ICTON'2026)</i>, Prague, Czech Republic, July 12-16, 2026.</li>
-      <li>S. Pandey, U. Prajapati, B. C. Chatterjee, and A. Banerjee, “Predicting Controller Remaining Useful Life in Software-Defined Networks Through Telemetry-Based Prognostics,” in <i>Proc. 26th International Conference on Transparent Optical Networks (ICTON'2026)</i>, Prague, Czech Republic, July 12-16, 2026.</li>
-      <li>H. Kafle and A. Banerjee, “Solving Large Square Jigsaw Puzzles with Quasi-Linear Candidate Selection Using DC-L1 Norm,” in <i>Proc. International Conference on Computer Vision Theory and Applications (VISAPP)</i>, Marbella, Spain, 2026.</li>
-      <li>U. Prajapati, S. Pandey, B. C. Chatterjee, and A. Banerjee, “FT-FSM: Fault-Tolerant Fractional Switch Migration for Multi-Controller Software-Defined Networks,” in <i>Proc. IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)</i>, 2025.</li>
-      <li>M. Mondal and A. Banerjee, “DyNoS: Dynamic Notary Subset Selection Framework for Validating Cross-Chain Transactions Using Stackelberg Game,” in <i>Proc. 31st IEEE International Conference on Parallel and Distributed Systems (ICPADS)</i>, Hefei, China, 2025.</li>
-      <li>H. Kafle and A. Banerjee, “Greedy Asymmetric Block Construction with Two-Side Verification for Solving Jigsaw Puzzles,” <i>IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences</i>, vol. E109-A, no. 2, pp. 124–136, 2026.</li>
-      <li>U. Prajapati, B. C. Chatterjee, and A. Banerjee, “DSFSM: Delay-Sensitive Fractional Switch Migration for Multi-Controller Software-Defined Networks,” in <i>Proc. IEEE International Conference on Computing, Networking and Communications (ICNC)</i>, Honolulu, USA, 2025.</li>
-      <li>H. Kafle and A. Banerjee, “Enhancing Compatibility Accuracy in Jigsaw Puzzle Assembly Through Multi-Color Space Integration,” in <i>Proc. 7th International Conference on Inventive Computation Technologies (ICICT)</i>, Nepal, Apr. 2024.</li>
-      <li>S. Pandey and A. Banerjee, “Target-Specific Optimal Sampling of Time-Varying Signals Using Greedy Approach,” in <i>Proc. IEEE International Conference on High Performance Computing and Communications (HPCC)</i>, Melbourne, Australia, Dec. 2023.</li>
-      <li>M. Mondal, M. S. Chishti, and A. Banerjee, “Investigating Layer-2 Scalability Solutions for Blockchain Applications,” in <i>Proc. IEEE International Conference on High Performance Computing and Communications (HPCC)</i>, Melbourne, Australia, Dec. 2023.</li>
-      <li>S. Pandey and A. Banerjee, “A Combinatorial Approach to Cardinality Constraint Sampling Using Branch-and-Bound Technique,” in <i>Proc. International Symposium on Networks, Computers and Communications (ISNCC)</i>, Doha, Qatar, Oct. 2023.</li>
-      <li>M. S. Chishti and A. Banerjee, “Instantaneous Account Settlement in Roll-Up Based Layer-2 Blockchain Framework for Metaverse Applications,” in <i>Proc. IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)</i>, Kyoto, Japan, Jun. 2023.</li>
-      <li>U. Prajapati, B. C. Chatterjee, and A. Banerjee, “GLBSM: Greedy-Based Load Balancing by Reducing Switch Migrations in Software-Defined Networks,” in <i>Proc. IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)</i>, IIT Gandhinagar, India, Dec. 2022.</li>
-      <li>F. Sufyan, M. S. Chishti, and A. Banerjee, “Energy and Delay Aware Computation Offloading Scheme in MCC Environment,” in <i>Proc. 5th Conference on Cloud and Internet of Things (CIoT)</i>, 2022.</li>
-      <li>A. Banerjee, M. Hasan, and H. Kafle, “Secure Cryptosystem Using Randomized Rail Fence Cipher for Mobile Devices,” in <i>Proc. Computing Conference</i>, London, U.K., Jul. 2019.</li>
-      <li>A. Banerjee, S. Pandey, and K. Khushboo, “Voice Intonation Transformation Using Segmental Linear Mapping of Pitch Contours,” in <i>Proc. 4th IEEE International Conference on Computer and Communications (ICCC)</i>, Chengdu, China, Dec. 2018.</li>
-      <li>A. Banerjee and M. Hasan, “Tap Based User Authentication on Smartphones for Visually Impaired People,” in <i>Proc. International Conference on Computing, Communication and Networking Technologies (ICCCNT)</i>, Bengaluru, India, 2018.</li>
-      <li>A. Banerjee, M. S. Chishti, A. Rahman, and R. Chapagain, “Centralized Framework for Workload Distribution in Fog Computing,” in <i>Proc. 3rd International Conference for Convergence in Technology (I2CT)</i>, Pune, India, 2018.</li>
-      <li>A. Banerjee, S. Pandey, and M. A. Hussainy, “Separability of Human Voices by Clustering Statistical Pitch Parameters,” in <i>Proc. International Conference for Convergence in Technology (I2CT)</i>, Pune, India, 2018.</li>
-      <li>A. Banerjee, F. Sufyan, M. S. Nayel, and S. Sagar, “Centralized Framework for Controlling Heterogeneous Appliances in a Smart Home Environment,” in <i>Proc. International Conference on Information and Computer Technologies (ICICT)</i>, DeKalb, IL, USA, 2018.</li>
-      <li>A. Banerjee, M. S. Chishti, and G. Kumar, “On Exploring NFC for Half-Duplex Communication in Read/Write Mode,” in <i>Proc. International Conference on Modeling, Optimization and Networks (MoWNeT)</i>, Avignon, France, 2017.</li>
-      <li>L. C. Hsu, C. T. King, and A. Banerjee, “On Broadcasting in Wireless Sensor Networks with Irregular and Dynamic Radio Coverage,” in <i>Proc. International Conference on Parallel Processing (ICPP)</i>, Xi’an, China, 2007.</li>
-      <li>A. Banerjee and C. T. King, “Building Ring-Like Overlays on Wireless Ad Hoc and Sensor Networks,” in <i>Proc. IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS)</i>, Vancouver, Canada, 2006.</li>
-      <li>J. Y. Lee, H. C. Hsiao, C. T. King, and A. Banerjee, “Canal: A Distributed Service Composition System Using Mobile Agents,” in <i>Proc. International Conference on Information Technology: Research and Education (ITRE)</i>, Hsinchu, Taiwan, 2005.</li>
-      <li>A. Banerjee, C. T. King, and H. C. Hsiao, “Embedding a Cluster-Based Overlay Mesh in Mobile Ad Hoc Networks Without Cluster Heads,” in <i>Proc. International Conference on Parallel Processing (ICPP)</i>, Oslo, Norway, 2005.</li>
-      <li>H. C. Hsiao, P. S. Huang, A. Banerjee, and C. T. King, “Taking Advantage of the Overlay Geometrical Structures for Mobile Agent Communications,” in <i>Proc. IEEE International Parallel and Distributed Processing Symposium (IPDPS)</i>, Santa Fe, NM, USA, 2004.</li>
-      </ol></section>
-      <section class="card content-card" id="teaching"><h2>Teaching</h2><ol>
-        <li>Advanced Data Structures and Algorithms (Monsoon'2026)</li>
-        <li>Design and Analysis of Algorithms (Monsoon'2026)</li>
-        <li>Computer Networks (Winter'2026)</li>
-        <li>Cryptography and Network Security (Winter'2026)</li>        
-        <li>Advanced Data Structures and Algorithms (Monsoon'2025)</li>
-        <li>Fundamentals of Computer Programming (Monsoon'2025)</li>
-        <li>Design and Analysis of Algorithms (Winter'2025)</li>
-        <li>Data Structures (Winter'2025)</li>
-        <li>Advanced Data Structures and Algorithms (Monsoon'2024)</li>
-        <li>Computational Thinking (Monsoon'2024)</li>
-        <li>Design and Analysis of Algorithms (Winter'2024)</li>
-        <li>Cryptography and Network Security (Winter'2024)</li>
-        <li>Advanced Data Structures and Algorithms (Monsoon'2023)</li>
-        <li>Programming and Data Structures (Monsoon'2023)</li>
-        <li>Computer Networks</li>
-      </ol></section>
-      <section class="card content-card" id="participations"><h2>Selected Conference Participations</h2><ol>
-      <li>International Conference on Transparent Optical Networks (ICTON 2026), Prague, Czech Republic, July 12-16, 2026.</li>
-      <li>International Conference on Computer Vision Theory and Applications (VISAPP 2026), Marbella, Spain, 9-11 March, 2026.</li>
-      <li>International Conference on Parallel and Distributed Systems (ICPADS 2025), Hefei, China, 14–17 December 2025.</li>
-      <li>International Conference on Inventive Computation Technologies (ICICT 2024), Lalitpur, Nepal, 24–26 April 2024.</li>
-      <li>High Performance Computing and Communications (HPCC 2023), Melbourne, Australia, 17–21 December 2023.</li>
-      <li>Advanced Networks and Telecommunications Systems (ANTS 2022), Gandhinagar, India, 18–21 December 2022.</li>
-      <li>International Conference for Convergence in Technology (I2CT 2018), Pune, India.</li>
-      <li>International Conference on Selected Topics in Mobile and Wireless Networking (MoWNeT 2017), Avignon, France.</li>
-      <li>International Conference on Parallel and Distributed Systems, Hsinchu, Taiwan, December 2007.</li>
-      <li>International Conference on Mobile Ad-hoc and Sensor Systems (MASS 2006), Vancouver, Canada.</li>
-      <li>IEEE International Conference on Sensor Networks, Ubiquitous, and Trustworthy Computing (SUTC 2006), Taichung, Taiwan.</li>
-      <li>International Conference on Parallel Processing (ICPP 2005), Oslo, Norway.</li>
-      <li>International Conference on Information Technology: Research and Education (ITRE 2005), Hsinchu, Taiwan.</li>
-      </ol></section>
-      <section class="card content-card" id="lab"><h2>Laboratory for Distributed Systems and Services (DSS)</h2>
+    </div>
+    <aside class="card facts reveal" aria-label="Career highlights">
+      <h3>Career Highlights</h3>
+      <ul class="timeline">
+        <li><b>2025</b>IETE Brig. M. L. Anand Award</li>
+        <li><b>2011 – present</b>Department of Computer Science and Engineering, South Asian University, New Delhi</li>
+        <li><b>2009 – 2011</b>SoC Technology Center, Industrial Technology Research Institute (ITRI), Taiwan</li>
+        <li><b>2009</b>Ph.D. in Computer Science, National Tsing-Hua University, Hsinchu, Taiwan</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ Research ============ -->
+<section class="section" id="research">
+  <span class="kicker">What I work on</span>
+  <h2 class="section-title">Current Research Interests</h2>
+  <div class="interest-grid">
+    <div class="card interest reveal" style="--c:#3f84b3"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg></div><h3>Distributed Systems</h3></div>
+    <div class="card interest reveal" style="--c:#3f8f78"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 20 6.5v9L12 20l-8-4.5v-9L12 2Z"/><path d="M12 11 20 6.5M12 11 4 6.5M12 11v9"/></svg></div><h3>Blockchain Technology</h3></div>
+    <div class="card interest reveal" style="--c:#7f6aa6"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div><h3>Software Defined Networks</h3></div>
+    <div class="card interest reveal" style="--c:#c4922f"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7Z"/></svg></div><h3>Cloud and Edge Computing</h3></div>
+    <div class="card interest reveal" style="--c:#c0625a"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1.5" fill="currentColor"/></svg></div><h3>Internet-of-Things</h3></div>
+  </div>
+  <p class="research-note">For more detail, visit the <a href="#lab">Laboratory for Distributed Systems and Services (DSS)</a>.</p>
+</section>
+
+<!-- ============ Journal publications ============ -->
+<!-- To add a publication: copy one <li class="pub" ...> and set data-year.
+     Each list sorts itself newest year first when the page loads; papers from the same year keep the order you wrote them in.
+     Mark accepted / to-appear papers with <span class="status">Accepted</span>. -->
+<section class="section" id="journals">
+  <span class="kicker">Publications</span>
+  <h2 class="section-title">Journal Publications <span class="count" data-count-for="journalList"></span></h2>
+  <div class="pub-tools">
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input type="search" placeholder="Search journal papers…" data-filter="journalList" aria-label="Search journal publications"></label>
+    <span class="pub-note">Newest first</span>
+  </div>
+  <ol class="pub-list" id="journalList">
+    <li class="pub" data-year="2025"><span class="pub-year">2025</span><div class="pub-text">H. Kafle and A. Banerjee, “Greedy Asymmetric Block Construction with Two-Side Verification for Solving Jigsaw Puzzles,” <em>IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences</em>, 2025.</div></li>
+    <li class="pub" data-year="2024"><span class="pub-year">2024</span><div class="pub-text">S. Pandey and A. Banerjee, “Cardinality constraint non-uniform sampling for maximizing reconstruction accuracy of time-varying signals,” <em>IEEE Transactions on Information Theory</em>, vol. 70, issue 9, pp. 6746–6756, June 2024.</div></li>
+    <li class="pub" data-year="2024"><span class="pub-year">2024</span><div class="pub-text">U. Prajapati, B. C. Chatterjee, and A. Banerjee, “GLBMF: Greedy-based Load Balancing in SDN by Reducing Switch Migrations and Prioritizing Mice Flow Traffic,” <em>Wireless Personal Communications</em>, Springer, 2024.</div></li>
+    <li class="pub" data-year="2024"><span class="pub-year">2024</span><div class="pub-text">U. Prajapati, B. C. Chatterjee, and A. Banerjee, “FractionalLB: Controller Load Balancing using Fractional Switch Migration in Software-Defined Networks,” <em>IEEE Networking Letters</em>, vol. 6, issue 2, January 2024.</div></li>
+    <li class="pub" data-year="2023"><span class="pub-year">2023</span><div class="pub-text">U. Prajapati, B. C. Chatterjee, and A. Banerjee, “OptiGSM: Greedy-Based Load Balancing with Minimum Switch Migrations in Software-Defined Networks,” <em>IEEE Transactions on Network and Service Management</em>, vol. 21, issue 2, October 2023.</div></li>
+    <li class="pub" data-year="2021"><span class="pub-year">2021</span><div class="pub-text">S. Pandey and A. Banerjee, “Optimal Non-Uniform Sampling by Branch-and-Bound Approach for Speech Coding,” <em>IEEE Access</em>, vol. 10, pp. 2797–2812, December 2021.</div></li>
+    <li class="pub" data-year="2021"><span class="pub-year">2021</span><div class="pub-text">M. S. Chishti, F. Sufyan, and A. Banerjee, “Decentralized on-chain data access via smart contracts in ethereum blockchain,” <em>IEEE Transactions on Network and Service Management</em>, vol. 19, issue 1, October 2021.</div></li>
+    <li class="pub" data-year="2021"><span class="pub-year">2021</span><div class="pub-text">F. Sufyan and A. Banerjee, “Computation offloading for Smart devices in fog-cloud queuing system,” <em>IETE Journal of Research</em>, 2021.</div></li>
+    <li class="pub" data-year="2021"><span class="pub-year">2021</span><div class="pub-text">S. Pandey and A. Banerjee, “A distributed approach to speaker count problem in an open-set scenario by clustering pitch features,” <em>Information</em>, MDPI, vol. 12(4), 2021.</div></li>
+    <li class="pub" data-year="2021"><span class="pub-year">2021</span><div class="pub-text">S. Pandey, A. Banerjee, and K. Subramaniam, “Pitch contour stylization by marking voice intonation,” <em>International Journal of Advanced Computer Science and Applications</em>, vol. 12(3), 2021.</div></li>
+    <li class="pub" data-year="2021"><span class="pub-year">2021</span><div class="pub-text">M. S. Chishti, C.-T. King, and A. Banerjee, “Exploring half-duplex communication of NFC read/write mode for secure multi-factor Authentication,” <em>IEEE Access</em>, vol. 9, pp. 6344–6357, 2021.</div></li>
+    <li class="pub" data-year="2020"><span class="pub-year">2020</span><div class="pub-text">M. S. Chishti and A. Banerjee, “Increasing TPS rate of state-based blockchains by parallel mining,” <em>Internet Technology Letters</em>, Wiley, vol. 2(2), 2020.</div></li>
+    <li class="pub" data-year="2020"><span class="pub-year">2020</span><div class="pub-text">F. Sufyan and A. Banerjee, “Computation offloading for distributed mobile edge computing network: A Multi-objective Approach,” <em>IEEE Access</em>, vol. 8, pp. 149915–149930, August 2020.</div></li>
+    <li class="pub" data-year="2019"><span class="pub-year">2019</span><div class="pub-text">F. Sufyan and A. Banerjee, “Comparative analysis of network libraries for offloading efficiency in mobile cloud environment,” <em>International Journal of Advanced Computer Science and Applications</em>, vol. 10(2), pp. 574–584, 2019.</div></li>
+    <li class="pub" data-year="2017"><span class="pub-year">2017</span><div class="pub-text">A. Banerjee, C.-T. King, and H.-C. Hsiao, “On state maintenance in cluster-based mobile ad-hoc networks,” <em>Ad Hoc Networks</em>, vol. 66, pp. 95–109, November 2017.</div></li>
+    <li class="pub" data-year="2017"><span class="pub-year">2017</span><div class="pub-text">A. Banerjee, M. Hasan, M. A. Rahman, and R. Chapagain, “CLOAK: A stream cipher based encryption protocol for mobile cloud computing,” <em>IEEE Access</em>, vol. 5, pp. 17678–17691, August 2017.</div></li>
+    <li class="pub" data-year="2010"><span class="pub-year">2010</span><div class="pub-text">H.-C. Lee, A. Banerjee, Y.-M. Fang, B.-J. Lee, and C.-T. King, “Design of a multi-functional wireless sensor for in-situ monitoring of debris flows,” <em>IEEE Transactions on Instrumentation and Measurement</em>, vol. 59(11), pp. 2958–2967, November 2010.</div></li>
+    <li class="pub" data-year="2009"><span class="pub-year">2009</span><div class="pub-text">A. Banerjee and C.-T. King, “Building ring-like overlays on wireless ad hoc and sensor networks,” <em>IEEE Transactions on Parallel and Distributed Systems</em>, vol. 20(11), pp. 1553–1566, November 2009.</div></li>
+  </ol>
+  <p class="no-match" data-empty-for="journalList">No journal papers match your search.</p>
+</section>
+
+<!-- ============ Conference publications ============ -->
+<section class="section" id="conferences">
+  <span class="kicker">Publications</span>
+  <h2 class="section-title">Conference Publications <span class="count" data-count-for="confList"></span></h2>
+  <div class="pub-tools">
+    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input type="search" placeholder="Search conference papers…" data-filter="confList" aria-label="Search conference publications"></label>
+    <span class="pub-note">Newest first</span>
+  </div>
+  <ol class="pub-list" id="confList">
+    <li class="pub" data-year="2027"><span class="pub-year">2027</span><div class="pub-text">Arupriya, D. Nadig, B. C. Chatterjee, and A. Banerjee, “SeFA: Selective Flowlet Absorption Using P4 Switches for Controller Load Balancing in SDNs,” in <i>Proc. 41st International Conference on Information Networking (ICOIN'2027)</i>, Nha Trang, Vietnam, January 13–15, 2027. <span class="status">Accepted</span></div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">Arupriya, D. Nadig, B. C. Chatterjee, and A. Banerjee, “GLOW: A P4-Assisted Approach for Global Load-Aware Switch Migration in Multi-Controller Software Defined Networks,” in <i>Proc. IEEE International Symposium on Advanced Networks and Telecommunication Systems (ANTS'2026)</i>, Roorkee, India, 17 - 20 December 2026. <span class="status">Accepted</span></div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">M. Mondal and A. Banerjee, “PPNF: Privacy-Preserving Notary Framework Using Zero-Knowledge Proof for Secure Cross-Chain Data Sharing,” in <i>Proc. IEEE International Symposium on Advanced Networks and Telecommunication Systems (ANTS'2026)</i>, Roorkee, India, 17 - 20 December 2026. <span class="status">Accepted</span></div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">V.H.P.S. Lalitha and A. Banerjee, “GAAL: Greedy Account Allocation Strategy for Throughput Maximization in Sharded Blockchain,” in <i>Proc. IEEE International Conference on High Performance Computing and Communications (HPCC'2026)</i>, Luoyang, Henan, China, Oct 29 - Nov 02, 2026. <span class="status">To Appear</span></div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">M. Mondal and A. Banerjee, “PaNS: Partition-Based Notary Selection for Secure Validation of Cross-Chain Transactions,” in <i>Proc. 32nd IEEE International Conference on Parallel and Distributed Systems (ICPADS'2026)</i>, Tokyo, Japan from November 22-26, 2026. <span class="status">Accepted</span></div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">U. Prajapati, S. Pandey, B. C. Chatterjee, and A. Banerjee, “Migration Overhead Minimization for Fault-Tolerant Fractional Switch Migration in Software-Defined Networks,” in <i>Proc. 26th International Conference on Transparent Optical Networks (ICTON'2026)</i>, Prague, Czech Republic, July 12-16, 2026.</div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">S. Pandey, U. Prajapati, B. C. Chatterjee, and A. Banerjee, “Predicting Controller Remaining Useful Life in Software-Defined Networks Through Telemetry-Based Prognostics,” in <i>Proc. 26th International Conference on Transparent Optical Networks (ICTON'2026)</i>, Prague, Czech Republic, July 12-16, 2026.</div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">H. Kafle and A. Banerjee, “Solving Large Square Jigsaw Puzzles with Quasi-Linear Candidate Selection Using DC-L1 Norm,” in <i>Proc. International Conference on Computer Vision Theory and Applications (VISAPP)</i>, Marbella, Spain, 2026.</div></li>
+    <li class="pub" data-year="2026"><span class="pub-year">2026</span><div class="pub-text">H. Kafle and A. Banerjee, “Greedy Asymmetric Block Construction with Two-Side Verification for Solving Jigsaw Puzzles,” <i>IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences</i>, vol. E109-A, no. 2, pp. 124–136, 2026.</div></li>
+    <li class="pub" data-year="2025"><span class="pub-year">2025</span><div class="pub-text">U. Prajapati, S. Pandey, B. C. Chatterjee, and A. Banerjee, “FT-FSM: Fault-Tolerant Fractional Switch Migration for Multi-Controller Software-Defined Networks,” in <i>Proc. IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)</i>, 2025.</div></li>
+    <li class="pub" data-year="2025"><span class="pub-year">2025</span><div class="pub-text">M. Mondal and A. Banerjee, “DyNoS: Dynamic Notary Subset Selection Framework for Validating Cross-Chain Transactions Using Stackelberg Game,” in <i>Proc. 31st IEEE International Conference on Parallel and Distributed Systems (ICPADS)</i>, Hefei, China, 2025.</div></li>
+    <li class="pub" data-year="2025"><span class="pub-year">2025</span><div class="pub-text">U. Prajapati, B. C. Chatterjee, and A. Banerjee, “DSFSM: Delay-Sensitive Fractional Switch Migration for Multi-Controller Software-Defined Networks,” in <i>Proc. IEEE International Conference on Computing, Networking and Communications (ICNC)</i>, Honolulu, USA, 2025.</div></li>
+    <li class="pub" data-year="2024"><span class="pub-year">2024</span><div class="pub-text">H. Kafle and A. Banerjee, “Enhancing Compatibility Accuracy in Jigsaw Puzzle Assembly Through Multi-Color Space Integration,” in <i>Proc. 7th International Conference on Inventive Computation Technologies (ICICT)</i>, Nepal, Apr. 2024.</div></li>
+    <li class="pub" data-year="2023"><span class="pub-year">2023</span><div class="pub-text">S. Pandey and A. Banerjee, “Target-Specific Optimal Sampling of Time-Varying Signals Using Greedy Approach,” in <i>Proc. IEEE International Conference on High Performance Computing and Communications (HPCC)</i>, Melbourne, Australia, Dec. 2023.</div></li>
+    <li class="pub" data-year="2023"><span class="pub-year">2023</span><div class="pub-text">M. Mondal, M. S. Chishti, and A. Banerjee, “Investigating Layer-2 Scalability Solutions for Blockchain Applications,” in <i>Proc. IEEE International Conference on High Performance Computing and Communications (HPCC)</i>, Melbourne, Australia, Dec. 2023.</div></li>
+    <li class="pub" data-year="2023"><span class="pub-year">2023</span><div class="pub-text">S. Pandey and A. Banerjee, “A Combinatorial Approach to Cardinality Constraint Sampling Using Branch-and-Bound Technique,” in <i>Proc. International Symposium on Networks, Computers and Communications (ISNCC)</i>, Doha, Qatar, Oct. 2023.</div></li>
+    <li class="pub" data-year="2023"><span class="pub-year">2023</span><div class="pub-text">M. S. Chishti and A. Banerjee, “Instantaneous Account Settlement in Roll-Up Based Layer-2 Blockchain Framework for Metaverse Applications,” in <i>Proc. IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)</i>, Kyoto, Japan, Jun. 2023.</div></li>
+    <li class="pub" data-year="2022"><span class="pub-year">2022</span><div class="pub-text">U. Prajapati, B. C. Chatterjee, and A. Banerjee, “GLBSM: Greedy-Based Load Balancing by Reducing Switch Migrations in Software-Defined Networks,” in <i>Proc. IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS)</i>, IIT Gandhinagar, India, Dec. 2022.</div></li>
+    <li class="pub" data-year="2022"><span class="pub-year">2022</span><div class="pub-text">F. Sufyan, M. S. Chishti, and A. Banerjee, “Energy and Delay Aware Computation Offloading Scheme in MCC Environment,” in <i>Proc. 5th Conference on Cloud and Internet of Things (CIoT)</i>, 2022.</div></li>
+    <li class="pub" data-year="2019"><span class="pub-year">2019</span><div class="pub-text">A. Banerjee, M. Hasan, and H. Kafle, “Secure Cryptosystem Using Randomized Rail Fence Cipher for Mobile Devices,” in <i>Proc. Computing Conference</i>, London, U.K., Jul. 2019.</div></li>
+    <li class="pub" data-year="2018"><span class="pub-year">2018</span><div class="pub-text">A. Banerjee, S. Pandey, and K. Khushboo, “Voice Intonation Transformation Using Segmental Linear Mapping of Pitch Contours,” in <i>Proc. 4th IEEE International Conference on Computer and Communications (ICCC)</i>, Chengdu, China, Dec. 2018.</div></li>
+    <li class="pub" data-year="2018"><span class="pub-year">2018</span><div class="pub-text">A. Banerjee and M. Hasan, “Tap Based User Authentication on Smartphones for Visually Impaired People,” in <i>Proc. International Conference on Computing, Communication and Networking Technologies (ICCCNT)</i>, Bengaluru, India, 2018.</div></li>
+    <li class="pub" data-year="2018"><span class="pub-year">2018</span><div class="pub-text">A. Banerjee, M. S. Chishti, A. Rahman, and R. Chapagain, “Centralized Framework for Workload Distribution in Fog Computing,” in <i>Proc. 3rd International Conference for Convergence in Technology (I2CT)</i>, Pune, India, 2018.</div></li>
+    <li class="pub" data-year="2018"><span class="pub-year">2018</span><div class="pub-text">A. Banerjee, S. Pandey, and M. A. Hussainy, “Separability of Human Voices by Clustering Statistical Pitch Parameters,” in <i>Proc. International Conference for Convergence in Technology (I2CT)</i>, Pune, India, 2018.</div></li>
+    <li class="pub" data-year="2018"><span class="pub-year">2018</span><div class="pub-text">A. Banerjee, F. Sufyan, M. S. Nayel, and S. Sagar, “Centralized Framework for Controlling Heterogeneous Appliances in a Smart Home Environment,” in <i>Proc. International Conference on Information and Computer Technologies (ICICT)</i>, DeKalb, IL, USA, 2018.</div></li>
+    <li class="pub" data-year="2017"><span class="pub-year">2017</span><div class="pub-text">A. Banerjee, M. S. Chishti, and G. Kumar, “On Exploring NFC for Half-Duplex Communication in Read/Write Mode,” in <i>Proc. International Conference on Modeling, Optimization and Networks (MoWNeT)</i>, Avignon, France, 2017.</div></li>
+    <li class="pub" data-year="2007"><span class="pub-year">2007</span><div class="pub-text">L. C. Hsu, C. T. King, and A. Banerjee, “On Broadcasting in Wireless Sensor Networks with Irregular and Dynamic Radio Coverage,” in <i>Proc. International Conference on Parallel Processing (ICPP)</i>, Xi’an, China, 2007.</div></li>
+    <li class="pub" data-year="2006"><span class="pub-year">2006</span><div class="pub-text">A. Banerjee and C. T. King, “Building Ring-Like Overlays on Wireless Ad Hoc and Sensor Networks,” in <i>Proc. IEEE International Conference on Mobile Ad Hoc and Sensor Systems (MASS)</i>, Vancouver, Canada, 2006.</div></li>
+    <li class="pub" data-year="2005"><span class="pub-year">2005</span><div class="pub-text">J. Y. Lee, H. C. Hsiao, C. T. King, and A. Banerjee, “Canal: A Distributed Service Composition System Using Mobile Agents,” in <i>Proc. International Conference on Information Technology: Research and Education (ITRE)</i>, Hsinchu, Taiwan, 2005.</div></li>
+    <li class="pub" data-year="2005"><span class="pub-year">2005</span><div class="pub-text">A. Banerjee, C. T. King, and H. C. Hsiao, “Embedding a Cluster-Based Overlay Mesh in Mobile Ad Hoc Networks Without Cluster Heads,” in <i>Proc. International Conference on Parallel Processing (ICPP)</i>, Oslo, Norway, 2005.</div></li>
+    <li class="pub" data-year="2004"><span class="pub-year">2004</span><div class="pub-text">H. C. Hsiao, P. S. Huang, A. Banerjee, and C. T. King, “Taking Advantage of the Overlay Geometrical Structures for Mobile Agent Communications,” in <i>Proc. IEEE International Parallel and Distributed Processing Symposium (IPDPS)</i>, Santa Fe, NM, USA, 2004.</div></li>
+  </ol>
+  <p class="no-match" data-empty-for="confList">No conference papers match your search.</p>
+</section>
+
+<!-- ============ Teaching ============ -->
+<section class="section" id="teaching">
+  <span class="kicker">In the classroom</span>
+  <h2 class="section-title">Teaching</h2>
+  <div class="teach-grid">
+    <div class="card term reveal"><h3>Monsoon 2026</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Design and Analysis of Algorithms</li></ul></div>
+    <div class="card term reveal"><h3>Winter 2026</h3><ul><li>Computer Networks</li><li>Cryptography and Network Security</li></ul></div>
+    <div class="card term reveal"><h3>Monsoon 2025</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Fundamentals of Computer Programming</li></ul></div>
+    <div class="card term reveal"><h3>Winter 2025</h3><ul><li>Design and Analysis of Algorithms</li><li>Data Structures</li></ul></div>
+    <div class="card term reveal"><h3>Monsoon 2024</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Computational Thinking</li></ul></div>
+    <div class="card term reveal"><h3>Winter 2024</h3><ul><li>Design and Analysis of Algorithms</li><li>Cryptography and Network Security</li></ul></div>
+    <div class="card term reveal"><h3>Monsoon 2023</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Programming and Data Structures</li></ul></div>
+    <div class="card term reveal"><h3>Earlier</h3><ul><li>Computer Networks</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ Conference participations ============ -->
+<section class="section" id="participations">
+  <span class="kicker">On the road</span>
+  <h2 class="section-title">Selected Conference Participations</h2>
+  <ol class="talks">
+    <li class="talk reveal"><span class="yr">2026</span><p>International Conference on Transparent Optical Networks (ICTON 2026), Prague, Czech Republic, July 12-16, 2026.</p></li>
+    <li class="talk reveal"><span class="yr">2026</span><p>International Conference on Computer Vision Theory and Applications (VISAPP 2026), Marbella, Spain, 9-11 March, 2026.</p></li>
+    <li class="talk reveal"><span class="yr">2025</span><p>International Conference on Parallel and Distributed Systems (ICPADS 2025), Hefei, China, 14–17 December 2025.</p></li>
+    <li class="talk reveal"><span class="yr">2024</span><p>International Conference on Inventive Computation Technologies (ICICT 2024), Lalitpur, Nepal, 24–26 April 2024.</p></li>
+    <li class="talk reveal"><span class="yr">2023</span><p>High Performance Computing and Communications (HPCC 2023), Melbourne, Australia, 17–21 December 2023.</p></li>
+    <li class="talk reveal"><span class="yr">2022</span><p>Advanced Networks and Telecommunications Systems (ANTS 2022), Gandhinagar, India, 18–21 December 2022.</p></li>
+    <li class="talk reveal"><span class="yr">2018</span><p>International Conference for Convergence in Technology (I2CT 2018), Pune, India.</p></li>
+    <li class="talk reveal"><span class="yr">2017</span><p>International Conference on Selected Topics in Mobile and Wireless Networking (MoWNeT 2017), Avignon, France.</p></li>
+    <li class="talk reveal"><span class="yr">2007</span><p>International Conference on Parallel and Distributed Systems, Hsinchu, Taiwan, December 2007.</p></li>
+    <li class="talk reveal"><span class="yr">2006</span><p>International Conference on Mobile Ad-hoc and Sensor Systems (MASS 2006), Vancouver, Canada.</p></li>
+    <li class="talk reveal"><span class="yr">2006</span><p>IEEE International Conference on Sensor Networks, Ubiquitous, and Trustworthy Computing (SUTC 2006), Taichung, Taiwan.</p></li>
+    <li class="talk reveal"><span class="yr">2005</span><p>International Conference on Parallel Processing (ICPP 2005), Oslo, Norway.</p></li>
+    <li class="talk reveal"><span class="yr">2005</span><p>International Conference on Information Technology: Research and Education (ITRE 2005), Hsinchu, Taiwan.</p></li>
+  </ol>
+</section>
+
+<!-- ============ DSS Lab ============ -->
+<section class="section" id="lab">
+  <div class="card lab-card reveal">
+    <div>
+      <span class="kicker">Research group</span>
+      <h2>Laboratory for Distributed Systems and Services (DSS)</h2>
       <p>The DSS Lab's research interests cover different aspects of the theory and practice of distributed systems, with a strong emphasis on scalability and resource allocation problems.</p>
-      <p><a href="https://amit-banerjee-webpage.github.io/dss-lab/">Click Here</a> for the DSS laboratory and related resources.</p></section>
-      <section class="card content-card contact" id="contact"><h2>Contact</h2>
-      <p><strong>Email:</strong> amit (at) cs.sau.ac.in</p>
-      <p><strong>Office:</strong> South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India.</p>
-      <p><strong>Institution:</strong>
-      <a href="https://sau.int/" target="_blank" rel="noopener">South Asian University</a></p>
-      </section>
-      </main>
-      <footer class="site-footer">The page is under construction...</footer>
+      <div class="btn-row" style="margin-top:22px">
+        <a class="btn btn-gold" href="https://amit-banerjee-webpage.github.io/dss-lab/">Visit the DSS Laboratory
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <svg class="lab-logo" viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M32 4 56 18v28L32 60 8 46V18L32 4Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+      <path d="M18 23h10c7 0 11 4 11 9s-4 9-11 9H18V23Z" fill="none" stroke="#f0ce86" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M43 24c-2-2-5-2-7-1-3 2-2 5 1 6l5 2c4 2 4 6 1 8-3 2-7 1-10-1" fill="none" stroke="#f0ce86" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="49" cy="16" r="3" fill="#f0ce86"/><circle cx="15" cy="48" r="3" fill="#f0ce86"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="section" id="contact">
+  <span class="kicker">Get in touch</span>
+  <h2 class="section-title">Contact</h2>
+  <div class="contact">
+    <div class="card c-card reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+      <h3>Email</h3><p>amit (at) cs.sau.ac.in</p>
+    </div>
+    <div class="card c-card reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+      <h3>Office</h3><p>South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India.</p>
+    </div>
+    <div class="card c-card reveal">
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+      <h3>Institution</h3><p><a href="https://sau.int/" target="_blank" rel="noopener">South Asian University</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container foot">
+    <span>Amit Banerjee · South Asian University · The page is under construction...</span>
+    <a class="to-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Nav ---- */
+  const nav = document.getElementById('siteNav');
+  const menuBtn = document.getElementById('menuBtn');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll(); window.addEventListener('scroll', onScroll, {passive: true});
+  menuBtn.addEventListener('click', () => {
+    const open = document.body.classList.toggle('menu-open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => {
+    document.body.classList.remove('menu-open'); menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+  const links = Array.from(document.querySelectorAll('#navLinks a[href^="#"]'));
+  const spy = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin: '-45% 0px -50% 0px'});
+  links.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean).forEach(s => spy.observe(s));
+
+  /* ---- Portrait fallback ---- */
+  const portrait = document.getElementById('portrait');
+  const pImg = portrait.querySelector('img');
+  if (pImg.complete && pImg.naturalWidth === 0) portrait.classList.add('noimg');
+  pImg.addEventListener('error', () => portrait.classList.add('noimg'));
+
+  /* ---- Publications: sort newest year first (stable), count, search ---- */
+  document.querySelectorAll('.pub-list').forEach(list => {
+    Array.from(list.children)
+      .map((li, i) => ({li, i, y: +li.dataset.year || 0}))
+      .sort((a, b) => b.y - a.y || a.i - b.i)
+      .forEach(o => list.appendChild(o.li));
+    const count = document.querySelector(`[data-count-for="${list.id}"]`);
+    if (count) count.textContent = list.children.length;
+  });
+  document.querySelectorAll('[data-filter]').forEach(input => {
+    const list = document.getElementById(input.dataset.filter);
+    const empty = document.querySelector(`[data-empty-for="${list.id}"]`);
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      let shown = 0;
+      Array.from(list.children).forEach(li => {
+        const hit = !q || li.textContent.toLowerCase().includes(q);
+        li.classList.toggle('hidden', !hit); if (hit) shown++;
+      });
+      empty.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* ---- Reveal on scroll ---- */
+  const revealEls = document.querySelectorAll('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) revealEls.forEach(el => el.classList.add('in'));
+  else {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), {threshold: .12});
+    revealEls.forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+  }
+
+  /* ---- Hero network animation ---- */
+  const canvas = document.getElementById('netCanvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, nodes = [], rafId = null;
+  const resize = () => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.offsetWidth; H = canvas.offsetHeight;
+    canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round(Math.min(60, W * H / 16000));
+    nodes = Array.from({length: n}, () => ({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35, r: Math.random() * 1.8 + 1, gold: Math.random() < .18}));
+  };
+  const draw = () => {
+    ctx.clearRect(0, 0, W, H);
+    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
+      const a = nodes[i], b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 140) { ctx.strokeStyle = `rgba(150,195,230,${(1 - d / 140) * .28})`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke(); }
+    }
+    nodes.forEach(n => { ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2); ctx.fillStyle = n.gold ? 'rgba(240,206,134,.95)' : 'rgba(190,220,245,.8)'; ctx.fill(); });
+  };
+  const tick = () => {
+    nodes.forEach(n => { n.x += n.vx; n.y += n.vy; if (n.x < 0 || n.x > W) n.vx *= -1; if (n.y < 0 || n.y > H) n.vy *= -1; });
+    draw(); rafId = requestAnimationFrame(tick);
+  };
+  resize(); if (reduceMotion) draw(); else tick();
+  let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { resize(); if (reduceMotion) draw(); }, 150); });
+  new IntersectionObserver(([e]) => {
+    if (reduceMotion) return;
+    if (e.isIntersecting && !rafId) tick();
+    else if (!e.isIntersecting && rafId) { cancelAnimationFrame(rafId); rafId = null; }
+  }).observe(canvas);
+});
+</script>
 </body>
 </html>
