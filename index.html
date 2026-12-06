@@ -69,7 +69,6 @@ h1,h2,h3,h4{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
 .sub{margin:2px 0 0;color:rgba(255,255,255,.7);font-size:.95rem}
 .hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
 .hero-chips span{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:600;padding:6px 12px;border-radius:999px;color:rgba(255,255,255,.9);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
-.hero-chips span.award{color:#2a1d05;background:linear-gradient(135deg,var(--gold-soft),var(--gold));border-color:transparent}
 .btn-row{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border-radius:999px;font-weight:600;font-size:.93rem;transition:transform .2s,box-shadow .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}
@@ -106,6 +105,7 @@ main{padding:56px 0 90px}
 .timeline li::before{content:"";position:absolute;left:4px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(227,181,90,.2)}
 .timeline li::after{content:"";position:absolute;left:8px;top:20px;bottom:0;width:2px;background:rgba(255,255,255,.15)}
 .timeline li:last-child::after{display:none}
+.timeline strong{color:#fff}
 .timeline b{display:block;color:var(--gold-soft);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
 
 /* Research */
@@ -136,7 +136,7 @@ main{padding:56px 0 90px}
 .no-match{display:none;padding:18px;text-align:center;color:var(--muted)}
 
 /* Teaching */
-.teach-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.teach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .term{padding:20px 22px}
 .term h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
 .term h3::before{content:"";width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
@@ -247,7 +247,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
       <p class="role"><strong>Associate Professor</strong> · Department of Computer Science and Engineering</p>
       <p class="sub">South Asian University, New Delhi, India</p>
       <div class="hero-chips">
-        <span class="award">★ 2025 IETE Brig. M. L. Anand Award</span>
+        <span>★ 2025 IETE Brig. M. L. Anand Award</span>
         <span>IEEE Senior Member</span>
         <span>ACM Member</span>
         <span>Ph.D., National Tsing-Hua University</span>
@@ -275,7 +275,9 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
       <h3>Career Highlights</h3>
       <ul class="timeline">
         <li><b>2025</b>IETE Brig. M. L. Anand Award</li>
-        <li><b>2011 – present</b>Department of Computer Science and Engineering, South Asian University, New Delhi</li>
+        <li><b>2024 – present</b><strong>Associate Professor</strong>, South Asian University, New Delhi, India</li>
+        <li><b>2020 – 2024</b><strong>Assistant Professor (SG)</strong>, South Asian University, New Delhi, India</li>
+        <li><b>2011 – 2020</b><strong>Assistant Professor</strong>, South Asian University, New Delhi, India</li>
         <li><b>2009 – 2011</b>SoC Technology Center, Industrial Technology Research Institute (ITRI), Taiwan</li>
         <li><b>2009</b>Ph.D. in Computer Science, National Tsing-Hua University, Hsinchu, Taiwan</li>
       </ul>
@@ -389,6 +391,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
     <div class="card term reveal"><h3>Monsoon 2024</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Computational Thinking</li></ul></div>
     <div class="card term reveal"><h3>Winter 2024</h3><ul><li>Design and Analysis of Algorithms</li><li>Cryptography and Network Security</li></ul></div>
     <div class="card term reveal"><h3>Monsoon 2023</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Programming and Data Structures</li></ul></div>
+    <div class="card term reveal"><h3>Earlier</h3><ul><li>Computer Networks</li></ul></div>
   </div>
 </section>
 
