@@ -136,7 +136,7 @@ main{padding:56px 0 90px}
 .no-match{display:none;padding:18px;text-align:center;color:var(--muted)}
 
 /* Teaching */
-.teach-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.teach-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .term{padding:20px 22px}
 .term h3{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-family:var(--sans);font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
 .term h3::before{content:"";width:8px;height:8px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
@@ -173,6 +173,17 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
 
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* Citations (Google Scholar) */
+.cite-card{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:32px 36px}
+.cite-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cite-stat{padding:20px 22px;border-radius:14px;background:var(--wash);border:1px solid var(--line)}
+.cite-stat .num{display:block;font-family:var(--serif);font-size:clamp(1.9rem,3.6vw,2.6rem);font-weight:600;line-height:1;color:var(--navy)}
+.cite-stat .lbl{display:block;margin-top:8px;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-deep)}
+.cite-stat .since{display:block;margin-top:4px;font-size:.86rem;color:var(--muted)}
+.cite-note{margin:14px 0 0;font-size:.86rem;color:var(--muted)}
+.scholar-ico{width:18px;height:18px}
+@media(max-width:700px){.cite-card{grid-template-columns:1fr;padding:24px}.cite-stats{grid-template-columns:1fr}}
 
 /* ---------- Responsive ---------- */
 @media(max-width:1100px){
@@ -222,6 +233,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#research">Research</a>
+      <a href="#citations">Citations</a>
       <a href="#journals">Journals</a>
       <a href="#conferences">Conferences</a>
       <a href="#teaching">Teaching</a>
@@ -256,6 +268,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
         <a class="btn btn-gold" href="#journals">View publications
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost" href="https://amit-banerjee-webpage.github.io/dss-lab/">DSS Laboratory ↗</a>
+        <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
       </div>
     </div>
   </div>
@@ -392,6 +405,7 @@ footer{background:var(--night);color:rgba(255,255,255,.7);padding:34px 0;font-si
     <div class="card term reveal"><h3>Monsoon 2024</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Computational Thinking</li></ul></div>
     <div class="card term reveal"><h3>Winter 2024</h3><ul><li>Design and Analysis of Algorithms</li><li>Cryptography and Network Security</li></ul></div>
     <div class="card term reveal"><h3>Monsoon 2023</h3><ul><li>Advanced Data Structures and Algorithms</li><li>Programming and Data Structures</li></ul></div>
+    <div class="card term reveal"><h3>Earlier</h3><ul><li>Computer Networks</li></ul></div>
   </div>
 </section>
 
